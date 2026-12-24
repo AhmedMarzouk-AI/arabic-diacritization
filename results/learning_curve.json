@@ -1,0 +1,17 @@
+[
+  {
+    "train_sentences": 3000,
+    "der": 0.1148,
+    "seconds": 17.0
+  },
+  {
+    "train_sentences": 6000,
+    "der": 0.1064,
+    "seconds": 33.9
+  },
+  {
+    "train_sentences": 12000,
+    "der": 0.097,
+    "seconds": 70.0
+  }
+]

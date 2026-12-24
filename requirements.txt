@@ -1,0 +1,4 @@
+scikit-learn==1.5.2
+numpy==2.2.6
+pyarrow==18.1.0
+matplotlib==3.10.9
